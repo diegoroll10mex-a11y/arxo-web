@@ -1,23 +1,95 @@
 {
-  "actualizado": "2026-12-08T22:55:16.878Z",
+  "actualizado": "2026-12-09T03:58:55.027Z",
   "notas": [
+    {
+      "titulo": "SAT va por 4 mil 500 mdp de empresas que omitieron retener IVA en venta de mercancías importadas",
+      "fuente": "El Financiero",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMVRYQ1RzVzlLVlF2V2tqeDJhOEJaX0VBT2VSTzFBc2w4elY1WnFOT25iTS16T1ZscExOaGlod1FObWZSVGRoY25UdVB0a3hGa3JTWVNKdkVtcjJfTldKQkc3aV8ybWhaWUxDVkNvbUVYWnFoa0RpRkFPRWFDN3Z4SzZuTHJlYnhRM3JGM0ZxT3RsUkVJcG5qWDE3eVp5UlFKdlBMeG9ySnhOMnRQaG0tWmhZVEVtVzN2d2pFd2tseURrQmVLZzVWTXVDNm9NMnNtUnN4UEgwbEJwMzI0dHE2MXZDWQ?oc=5",
+      "fecha": "2026-12-09T03:23:00.000Z"
+    },
+    {
+      "titulo": "El último gran evento relevante del año",
+      "fuente": "El Economista",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcDh2ZkdacE9NcG5jemFaeGdELWxkVTBBeE04WFZPMGFaSkZYTnd2SWlzdjVXODJZYzItN3ZwWDJrYnMySF9YYTdRdkFlWkFnbWU1NmUtVG9CLVFOeFRRZExsOS14eFBQbm85VGQ0R0VSekE2bDA0NDQ4Vk9aNExxenVYM0h5X2RaX0xXcXl0YTBtT0pHSWxLStIBngFBVV95cUxNc1V0a1h2RXBDVnJnNUtGUkVEMXpQZ1cwWTRPd25KamdfdmxnRTZLX2MwbmFHNDh2M3oxdjFEalBHSG5lLWFYeWpWNXdTdG9LcmtjMkdBVGZYX3lQR3BDejVacm9LNXh2UW5rWllxLUljNnFDdGFJVXFQR1ZtbWJaWFphRU0tRU9GYTVqQW9VZ0dKX0xQR3pfT21qcjdvQQ?oc=5",
+      "fecha": "2026-12-09T02:55:27.000Z"
+    },
+    {
+      "titulo": "El oro bajó atento a decisión de la Fed sobre tasas",
+      "fuente": "El Economista",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNW1mMFRBMXppVlc3Q1ZjenRCWUJzaThYRVBDSFdTd1FqRkVVbnBFVmF2ODJONHJFbDJOdGo3WVZkdmZRaXZzeW9ZdU43UnJVMUtudUFrRHJacHNfUjJZYjcxajVCNWUwLWFsejZEc18xOGRMRHdfaklZNGpMQjhScjRtQ2lobDdDSFF0U2JWZFVoUG9sZVY5VFV3Vm9rQdIBowFBVV95cUxPb0dVa1pZTlVFUEFHSVVsM3VuR0M4RFZ5ak9mZmNYQWR0b3F2MXBHbENMenBOV0txZmZza3BoYW9YOE9vZEtQeDRMNEg4czBmYmtDekstSFRTVTF3NUoxV21TU2FUSWRGNUFPTm9xaHMzamZVb01ENUhfcmpkX2tKSnV3SkxLbHFwYmRGRzc0ZU82b3JLb1VYeGJyZXFnSzhuQksw?oc=5",
+      "fecha": "2026-12-09T02:46:23.000Z"
+    },
+    {
+      "titulo": "Déficit comercial de EU con México anota máximo de 30,388 mdd",
+      "fuente": "Forbes México",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMFRwUjRRN2pCcU01YkJZY2RVY3JFYXByRXdhS3RCT0JvVzlBaHprUnFqUmZZMTl4SXNDandvb2JDclYzR0VlaU5BUGtKLWFKSGlpQ1JPd0YxT2t6cUpnRVVacWxYTmt6OXdZX1oxdjk0TGpHYWF2VzliWUc5SzNVaUg5QzFqczFfYklV?oc=5",
+      "fecha": "2026-12-09T02:16:00.000Z"
+    },
+    {
+      "titulo": "La regulación en acción: aprendizajes desde México",
+      "fuente": "El Economista",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0ZSYW1KZWdsY3JjQ0p3bUsxMGJ2MUlYRlk5YnJjMW0wMmZQNlpOcFVTNWFUbmYtUDVpRmxyMC1SZ0xHbGhXcEhuVFBiRkd3Mkhza0Z1dHJfMlNCQnFtUnQ3VkZrREttM2tiRm9fRmdBcmxMRDJMblZqQzVFWFNmcEE5ZWVqaENHd1FGNmJvNjIzNzYwZ1duYXU4ZnVZQU3SAaQBQVVfeXFMT0dlWUM5M3gyckhXRUU5VHUxQS1rbjhVNWNOSWZYWFRHbDF2ekJKOUxGNnNNb244QklnWXVvOW5tRl9weF9ZWHNjREJfcFBkbFF4UnQ2QzZyRFZEU2hzMjFMTzllNkJwTWdlTVZGUl94N1g2SENhNkw1clhNZUxtbGJHX21RM1hKSmtHekpTUDFyUWphS3docHc3NmFmMl9rY0pteVE?oc=5",
+      "fecha": "2026-12-09T02:05:46.000Z"
+    },
+    {
+      "titulo": "Senado abre debate sobre futuro del T-MEC; buscan fortalecer industria nacional",
+      "fuente": "MILENIO",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMVdaNkZhczQxN3dmVHF3aGQ1U0x3RW1ybDRRM2J2N09kdkNjZWtBbGhwNVZkYVRkc3QzUEJueExmeU1BRzdkRjhaZFpacUUtbThBVWlVcTFSNkNJOGNWa2tyUkhNTUkyQWpIdlMzZnFESkNLQkl5MFZqaHdqZU5ZNXAtcHc3NjIxeXFWbEhJS2Y3RkZnaEpnSFpR0gGaAUFVX3lxTE5pYlVGV0x1WU9LX3lKVldTd2pZMkN5NVRVTDVyQ0Q1aHh2OEJhOE9WMHRCS21lRUozN3BPSmU1MVZ2eWdQRk41TTJBa3ZkRTRmeU9xNHRzZHVOdklZZkR5cnhEUGE2NUwydTROUno5LUUwWUhldFFrZlhWMVBhWm9BZjBzVGFaNFJ6SldwSFZxc2xDRi1sazNaSlE?oc=5",
+      "fecha": "2026-12-09T01:38:00.000Z"
+    },
+    {
+      "titulo": "La creación de empleo formal sube 22%; Banamex prevé mayor expansión en 2027",
+      "fuente": "Expansión",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdkI5LU9DTXJVR2pxUFBma3hKYkh3UWU1V0VGeFlwcDQzcnIzamp5OGZYeHUxYmQyMnNCdHZsV18xdUo1RFFUYkhvUWdMMVFWY0ZqWHNraWpfc056VnV2UWE3TlZVa2JzeVJLdWJaOEVyaEM0WS1aNjRRcDAwcmVpZTRaU3c4dGtjLVdqdWZCaDRjUVZfMjA4TTNaQS1iNWhRTEHSAa8BQVVfeXFMTWMwd1RYVlF3bmhxSEJCRkhlelkyU1d4UjNYM0VPTTdZU2pHSjYxdFIzVFpsM0xlZjhvNW5qUkQwLTVQaUZJSERhZzhHZ0JSOVRHbFVxNnF5QUYyVTh5b0FDSVpxNkxHOXdNMVJIOTMydENFT3FnV21vWHk2RGlzOG1HNTh4MEo1ektRUXlPZGRhQ2dkWFJMa2hRRTAzdE9EZmk5R0pCRU9INTFYeEFRNA?oc=5",
+      "fecha": "2026-12-09T01:38:00.000Z"
+    },
+    {
+      "titulo": "El mundo en 2027: la incertidumbre no es nueva",
+      "fuente": "El Economista",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRmZ4d3RpekkwbzF6VDRscGwyS2Mtd2tFVS14ZzR5X0tFNFJDc05mT04yV3psanVQRFgzclQ3TklnNXZwYmF3TWFtM3dTYjNIV21Eb2pGYVdrQ1ZfY0k5T3RzeEI0cnBJbXVPSF8zZlk5LWxoRERPS1NVVkxLa1dVekxmemVBbUN5YmRkQ0l1c0V0Umw3VUHSAZsBQVVfeXFMUHl5SS13YjVSaFJ3eGtYal9KbFQ5THM1a0lwZ2ZPbjAzcmRkeHUtbEUxMXphM25fVE5YRGE0azBHNUJYQWxTR042Q2pGeWEtcW1mSGN0emdJcUxZdnFBV3llX2VScEtHbWxzbDBla0N2MUx5eklId1NLVWRZc0p4OHFrNGw5SUNMSkFDV3ZEa3JpRURsdjdkTGlKVVE?oc=5",
+      "fecha": "2026-12-09T01:33:36.000Z"
+    },
+    {
+      "titulo": "Senado discutirá reforma de seguros médicos mayores este miércoles",
+      "fuente": "Expansión Política",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdlhiRjE4NlZYekFOaFkwNzhOTTlMYjZiVk5YZ2JzekxyaFRwSWtrdHZxUTJDYnZXcnBaWnplX2E2YlRDZUtBZnNGNVVHVnBKTHNyUEZ6WGxFMGRjemhUN2ZLd2I2UUkxS3YwNHgwZ08tbFdsM2R5N0NhZXREMFFOdktxV3FERmNLQTlZRWRUaWVfZTAxaG9EUThQMml5Yy1IS29sV294bV9melFM0gG6AUFVX3lxTE5KTG51U3pzbEhHakV3VUJwVndJZzRFQWpOd1BEX1FFVHBObGRPcVVRXzJZNFY4THJiS0VFY3pKM0YxSVd5a0lBRUZGclVvVjFCamVDRGUyTU5Hcm5zWksxb2lVWDBkUjlKOWN3Y2NhTjNNQVNHcmx1SFJySkhNMnlidXVFaDNwTko2dVdFWnJxR255MFd4ZlJ1YzBCRnM4ZTZDYXhoMlNHS3ZhVnV6SzJWYUxuaWRUMzlJQQ?oc=5",
+      "fecha": "2026-12-09T01:24:00.000Z"
+    },
+    {
+      "titulo": "Diputados aprueban reforma para transparentar precios en plataformas digitales",
+      "fuente": "Forbes México",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZFY1Skd4ZjRwMEd3cVFQRUxtRDBDYlA5bERlSzZOSElrd3lsUmtZYjFtU3p4TzdycmhqVEFiTFZFWkpTY0dFSktpMDlnYW52VGs2RUJsRng1bFFJX0NuZVg0bGhxYUhaRFdHQXhqZ1NlSTBRdDlLWndUVFJkdER1OTFVSV9FT0ZEVzFkMVFhZ2xuREVlVU4xZVpVNmZTLUFrWEd3?oc=5",
+      "fecha": "2026-12-09T01:04:00.000Z"
+    },
+    {
+      "titulo": "SAT mantiene reglas fiscales para maquiladoras: CCE",
+      "fuente": "El Universal",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSE1HX2dlY2lGTTlsV2ZSVmJ2bHR6N01JWmE1U3BfWUFoVk1xMndydTM3dnBVTzVvNGdUVk83bUpEQzAybnZYdmhyaHpjeF9oWl80ZlZLYkFuc1duOXBsejFkdHFKbmNYeTlKSzhWMWRUdWlEalQyUTlITGl2aEdsRXVTV0pvcFJxUFIxTTZXWUxhakFMV3Z2X0NfaVhiSWpkMVIzeElMNVZ3U3NSZ0MwMVg3a2RRVE5obmt1WTBBYnh5S3A4aWlNTFZOUjbSAeABQVVfeXFMTS1MSldaM3lxWnRBbDlIRUZHZVpNUW9IczMxbnFmNHdFMVlRQ3NwNnZnYW5ldm9xZmxJZ19lM25TT2JiUlRFS2pHc2xmZDdaT084bkJGMG90T1pxNUxkTHhEU1E2RDlES0lZNnJXNHBvLXE2bmx4Z2V3WTQ3U2FMSmpJVElSbVhLcTJNMkJfdXhxbWt1TmwyeFFFTkVjYmhZS2xCLVkycndIdjIyaEtDU1diUXUtcDh3SkpFSXZlZHpfR1pRYXBnNVZ2U01qWnBjZGx6dmJTbVpvQ1VVSFNnVG8?oc=5",
+      "fecha": "2026-12-09T00:39:35.000Z"
+    },
+    {
+      "titulo": "Empleo formal en México registra nuevo máximo histórico: STPS",
+      "fuente": "El Universal",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUnVxMDdYd3FKdG9pZlFsclB1eGFKYTNSeDFJMmpTazliTjNacmxsM2NYVndVRFJhRzdpUWM5alRwcHFQdWZ6VlFjSGVtc0pzVUNFYVdzY1ZwSEN3RUJjOEtnbS1tX0RzOG1hVUFUQzQydDZNem45TmpLLThUaGNWQkk1X3U1T2JrZ2FQNDNoN0NNSjRDX0xfQy0wdUZ3djBKLWJ1UzNDX19QN1pnc0hzQTN1UXpEMXdpQ0s0TG1yT0ZJWkxHTV9iNNIB3AFBVV95cUxNNW0zSmhQNGZPaTlfMG5JTXJ2RGJPRG5CVkE3Y3JCb1hTZG11N3h0S05idUhkRHV6bnNfLU9vS1JfQ25FSERJN1Fwamd3TGp1VnlmRUJzQzdHZlFpTUFIQ3JmQlQzVlB2Skg4TjY0SjI1eVpvektIQzFOTE9PQV9uS01TNVNoN3k5anV1SHc0MHdELVZqY243aVB0R1FnYmxXQzRYd1NvN0VGSUdJRHczRlVVQTlLT0xfS2RZbWtfNldhV3ZrXy10dnUtbnF6ZWlyUjltWTZyeWpiaXZ5?oc=5",
+      "fecha": "2026-12-09T00:10:27.000Z"
+    },
+    {
+      "titulo": "Registro de empleo formal se triplica en noviembre",
+      "fuente": "Forbes México",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Pd3hIRjNIR3BUaVFfVTdkNDRIYi1qeUQzdEUxeC1lZmtlRmNaeDREc1UxMlAyVjRzY0trZ2ZGYlRsYjgxZ0I0dlBYTTc4ZW1ncDNsUzl6VlgwdmhYUXZZdUZrNmxZdFlvd3RudXNUNHBfdWFuLU1iWDZ3N2cwdw?oc=5",
+      "fecha": "2026-12-09T00:04:00.000Z"
+    },
+    {
+      "titulo": "El SAT estima que empresas pagarán más de 4,500 millones de IVA, tras resolución de la Corte",
+      "fuente": "Expansión",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVHRpazh5MkJiYVUyQ1BiZXhYT0F1djRmRlZLTWlieHBsSEJNSDJEcnMwQll4RjI2UFNOOVpuMHQySHlTZ1lielp2MVhkbjdJSDZVNk1xYzZfVzRUQk0weHhQVmF2dlJDUG1BSHdPamh0Z3gwYko1dWljNTE1a21hVG1uR3lfZ244VnhTQWxQSnY3bXB4YnBPSzIyMTfSAaoBQVVfeXFMTWdSRFgyN1RUWDhiQ1lYdU4tQnBYNTdyUnZnaWRtd18zU2g3b2JaRm14M254X2NuRE1HZG16TU1qR3lkRTUzNXVjdGNOMHZzUVZIeFRxd1Y3emRMLWdoajNtdzNtNDZkN3dDQnJ3ZTNQWkFpMUlQUFdPRTFJQ2h6c3B6bHJxOFBZd190RllnNTFDT1lVcFBCZXROTlNxTmpqdnllZDZ1anVBMlE?oc=5",
+      "fecha": "2026-12-08T23:26:00.000Z"
+    },
     {
       "titulo": "La evolución industrial en México es una oportunidad para Schneider Electric",
       "fuente": "Expansión",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbm85OGJTMU1BX1lubjZMWVhmNkhLU19sZ1pKaXNESTdZWV9LNHpuWVpmbUZWWEM1QVNmNzNmeWkxQXFFc1NUcmw5UWJzUGJnTHlpMFlRTC1zWE9ndXQ0WjhnYTVNZG82YUZSQ01lNnBBWFJQcW9JSlRRaURBN2F0VlBBWERNbWdkNzJoT1NjN1B6dHRYX1JCQzdfUzJ3MjhKQ3g4dkNXV2w2Y1ZhQnNyTVZrcDlfelVy?oc=5",
       "fecha": "2026-12-08T22:21:00.000Z"
-    },
-    {
-      "titulo": "Economía de Querétaro crece 1.3% en 2025 impulsada por los servicios y la construcción",
-      "fuente": "El Economista",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQenYxUU5qTTBsc2Q3U3licWtHUVViTG9RVHBxb2NpOWRUZ2VUcUt4cWFzOGVGSjJyWEd4SGxhR25HWlZFU2oxMGNIN19DbGVBSFJweXRfTVJnZGdRUmVraGpEZnhRMklQQno1ZzR0bDlvbjdYdFhyekZqLTBUXy1PUVpDamtDelAtMmRuczdsNThGQm9xYkZ1N0V5V2FKRUtzSHNwaTMwZUp6ZDRsUDIybzhwNG1vaXYzUlh4TzdmVmtEUTJSbWfSAcsBQVVfeXFMUGV3TjJfb05WT0dsNUVTVlFDSEFGcF9vT05nYW1mVE0zSDFFSE9wNWVwMGJHVHNVSGNNRllUNzVLSHZmaG5Td1ZyblV5VGJpclpVbGlJU0RPQ2FOWXB6Sm5CWFJqVGxqcXZjU3lHN0pEdUppQ1NEb21LMm9PM3gzOERNbzlvd2xpenliUVMwS3NvcUFFM1lLajJpMVgxX1VrdUU2c0VfRUpoQmdzSVdQWnBaOXFuSVV6c2FrNTVNWVd0d1NySFRxaDNGODg?oc=5",
-      "fecha": "2026-12-08T22:08:44.000Z"
-    },
-    {
-      "titulo": "EU acusa a tres personas por enviar tecnología de Nvidia a China mediante Megaspeed",
-      "fuente": "El Financiero",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbjVxdzhldlhwOFNQdUIyNWstQWNmbmpXZThmSWdzbVhsdFUxbGFaU1ZzOHV2anZtS2hlaVRubndKUzI4UUZucmRTX2FxdTFsUHZKQnk4RktZdXFaNUdVZ29QQVJpX0xhUFR2S0gzTTBCTDlKdGJMLUYyUDlueWZRRnJOTGFYZmE0M1JlRXpYMnI4dFBENldhSWwxZTJuVFVuSV9EOWgwcHdfcFpFVmY5N3dGUnNnbE5scVpBY2F4YVlqbWQwQVRva0MyUk1Gdw?oc=5",
-      "fecha": "2026-12-08T21:59:43.000Z"
     },
     {
       "titulo": "México le vendió mercancías a EU como nunca en octubre y ya superó la cuenta de 2025",
@@ -32,10 +104,10 @@
       "fecha": "2026-12-08T21:40:18.000Z"
     },
     {
-      "titulo": "Carlos Slim y Germán Larrea generan las mismas emisiones de CO2e que 22 millones de mexicanos",
-      "fuente": "Expansión ESG",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdTN2VHJvd3pUc3VGUVQ0VlVMdDJac1JiZ0Y5eC1scmtDRWVYbDhPQ3c5Y3NIN0s2MnJxc2RhbmdzQ2xYLWlsVW1hZ09XbWFCTHJFdEtjbEt0WDFPaTNXOXZPSzdlOWVpenRjN0lfVEhBMnRGWnM4OWZKenl4OW9CRU4xUVUzTG5waXZPTFJncmllWnFTVmZ0dHZRb0tWSVQwRkJkQkpwcjZOYWxiMzg1S3hZM3M?oc=5",
-      "fecha": "2026-12-08T21:33:00.000Z"
+      "titulo": "Senado dictaminará reforma a seguros médicos este miércoles; minuta pasará de inmediato al pleno",
+      "fuente": "El Universal",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTTVZbUpoSlZBR25uUEZ4Ni03Ny1jbnd0a1pmRHVjWTZTX1JWQVMtZzBqTC0wTVJBYU1BLS1ZN01UdDZaYXZGRENfQmJvZHRoMVhoeklxRnBFazlDcG1MaEpiWHVBMlUtLS1VaVdEbzJFcDJxSGVBeXYzaEpGQjE2Z0d4bFRWNjVHVm81UjB3Q2VVLVVUVXBFc3NUM0sxZTh4R0JLaGtlT3RxYmJrQ1ZXWXdncFJjdEJVRjd1bTBHdllrclUyRWpNREpKck5vSHc?oc=5",
+      "fecha": "2026-12-08T21:35:00.000Z"
     },
     {
       "titulo": "Ni China ni Canadá: México paga menos aranceles a EU desde los nuevos gravámenes de Trump",
@@ -44,82 +116,10 @@
       "fecha": "2026-12-08T21:31:11.000Z"
     },
     {
-      "titulo": "Así operaba presunta red de despojo de viviendas en CDMX: Usaban documentos falsos y perros agresivos",
-      "fuente": "El Financiero",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTXM1MG5INVd2SjRHOVprcmxyMkd6UDhQYlk3SmhpYklsZGRSQTdLTjlQVzdfMVlvb1B4R1lzLTZKb0FrRVhfeDA2NjdUY0taMGdqTHpvSktiME5WN0M2WUVtVmxrNlRMamJ5RDZSN095M0NJVWVBLWx3d3VRaXV6bjZLY1lENkJ2bmQ0c0NaYndFVllmck93bm0zT19YY21uR2tMVHdNUkVacnB6MVFJWEdtbDFpb3NMemNqcWloWU9xYllCd3dJdzdzb1ZQVGVQT1lSTmwzcUUyOFcxcWlsQzU0aw?oc=5",
-      "fecha": "2026-12-08T21:29:13.000Z"
-    },
-    {
-      "titulo": "Peso mexicano registra cuarta caída consecutiva frente al dólar; pierde 1.80% en su racha negativa",
-      "fuente": "El Economista",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeTE4WmxiOGdvQnY4ZUg4eGRRVFNqcHhjeDRrQ24zWjdTUnBGRHdveEUwUldWMHFqZHZDZG5rWHdtRDJtbHVfYUQ2QUNEblFtbW9kRFNHRm1xR1ZzVnZzV1BkUFFORzVsOUxlX0lRXzdma3JyQmFzSVVuVjluRW50N2RZN1pUaHptRDVnY2lOT1hoazhHdGtGZFhMZFpDMllCbE5xZlgweEdfaHfSAbABQVVfeXFMT25mRFoyR0diOGNLSUlpalhLQnBZRWxtZTZ5V3Y0R0RZY3M5Q2JOR3YxakxjU3ZRczFybWRrR21HN3VCeHFBZEh5b3dqdlZBcGdVRFhDNE05dWtBekdtcXJqaXFCVnhqcXlMbGR4dl9kQUprazItcjRvdUpRc0FabUdPRlRVeTg1NVpxYVZ2cDJrQmpTQklqRjJ1TzZ5bDNjcElCeHJHc05PRzdxdW4tclE?oc=5",
-      "fecha": "2026-12-08T21:17:03.000Z"
-    },
-    {
       "titulo": "Peso se deprecia ante el dólar previo a la decisión de la Fed: Cierra en 19.87 unidades",
       "fuente": "El Financiero",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVmxDRlVValNKS0NEU18zOFdiejZqRkVjcFc0azlIR19uUW41VXI0S0FheFF2czlGQW1wXzMzdmE5UFBaMUd2bVM0cklEaTlFT3pkOEVrWTI2UnNDSEVGQUtrRFFQbkxVektVOHNhMTZUOGpCeU9ha1ZKcVFmdUlaZ1V6Y3d1ZWlnZjEzdi1FSTF3bE5JYlRLWGVTSHR2Z2JDT0FSd0J0bnNQUTdHQkFtTVVR?oc=5",
       "fecha": "2026-12-08T21:11:47.000Z"
-    },
-    {
-      "titulo": "Aumento del salario mínimo debe ir acompañado de revisión al sistema fiscal: Oxfam México",
-      "fuente": "El Economista",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUWRYb2JEbzQwWW1yTUlFQ1JLd25OZUxqZ1lib1JqOUZqU3hTLVZCSUJhVE40Z1VoVkg0cjBYU0pDX05tNEtSbUlFT2dKZkMwWXFOd1VvQlZUUjM4XzhodjZZZV9IMmE4czFuWlMtR2lhTWM4Unl1RkF0TUhpTU10b0tkX1plWUQ5SU5WS2xXT2RtdmVEWFZqRGVZM0otbkFtUXJmSk1oell4WHo0c2N0YUNXQlo0ZTE5VG1RdUNDZVNCMnR5X1RrbXJxZGhkMy01VV9hWVI0SDNpMVHSAeABQVVfeXFMTXNhNVpRRng3YmNZU3N1WXNtNVBDT1JuTVZHR3VkTE95VFQ4NWVsYmhGcDh5VDAzTExCZlFXdGhobGhFU1h3OW5ZMWlJREMwZElZVjIxeGJ0OUpPQ24wODhqNld5VERCUWZrUmdzbUctRUdIRE5oQjh4VExRZWdDSmNIZlhxYUM3TVoxdm1Xc0pKcGhBZWoyc3JqeXVDeGt5YktjRDllel9BRFJMTWhZOFdCa1MwVEhybmZGOGhsM0JMZVNNb2lZS28yMHAxMm5wWGNXZ2JSUmJMeU5WVXZ0Qjc?oc=5",
-      "fecha": "2026-12-08T21:09:01.000Z"
-    },
-    {
-      "titulo": "BBVA eleva a 1.9% previsión de crecimiento para México en 2026",
-      "fuente": "Forbes México",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZUhwRmw4UTIwb2tqM1N6THpIenZkelBKRm5yZmpjN0FwLVpXT2pHWmxKRlAzcmlfSjhudTJrQXhmUUx4UW94R0szU0w1cmR2elZFcGlQdmt6akZPcDNRUFdoZUtrLVp5U2VqWllGWFJVQ1JCZ2IwR25BeE02SFVCUGxQQ0FSdUVabm5SRA?oc=5",
-      "fecha": "2026-12-08T20:50:00.000Z"
-    },
-    {
-      "titulo": "IMSS endurece revisión en pensiones: implicaciones para los actuales y futuros jubilados",
-      "fuente": "El Economista",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcHBuNUcxR0RkeHZaSkhyUXhMak9jVDU4Uk9nT3hxWnNxdWFQV2tWaTNtSWdzRnphN3NJWVJyLUlUbVUyQ0tRTTJCaGJtWUVsdTlQZy10akotVHpmVmtTdFhWUHBMUktUeGs3a2xGMkpvcHJlOWhPQVdabm5GSHZKSllSeGg4c2hLcTRxbXE5RTN1akxmbnRJbXVyZVQ2SUVzWEdjNGJ4MmEwXzVOcllIaDdETEhxMDRTOUNKcWJIbmJmbWpVcGNBb241bHM0SWY3V0FCSWlQWVBLU3JkNlHSAeMBQVVfeXFMTTM4eHpkTnE3TVF5d0tjbkVVblJac1hjdm95SERSeVF1SHgzbUkwQjhDaVZIZmFtWkgzanNrcjZNRE1SSkQxaFI0VnFWRnktS3hWTVpJRnRWZDBBNnBHZ202UWZnRGJoUlV3cTN1NTNsTVBLcEJuaFM5bkJGYnpSRmxsS0NfZjctVVB5akZTdDRGSWVKU2JxR0RZd0JLeDNocF80bEF3b0dFOFBCMkkyMFV1eGc5WGFyTEwwWDJnLW5mZ0I2SUxjbml3bDBfa3hLbEg0M1BOeHNYOXhRZUpRYzRIT3c?oc=5",
-      "fecha": "2026-12-08T20:46:13.000Z"
-    },
-    {
-      "titulo": "Aeroméxico y Delta agregan tres nuevas rutas hacia Estados Unidos en 2027",
-      "fuente": "El Universal",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaFhUQ0JLbEQ4OUVlWERRS1Y0LUtVdE5JeW5YenlyRnRtYldQVHpMMXBxV1ZRcm52cjR6TDg0RllhM3pHVFJIWVdNZEJMYnk0LVdEY2h5djFIWDVtM0lia3ZHSkdXcjlKV1JjM29vcVpEZEJ5UDZCUU1KOFBBREp0QlJQLTVySl9Na2x3dzZ2V3hPNHZwQ0UyVktkSWY0RmNDUmtUX0ZzWEJZeWhBZnhlWGw3dzN2WHczc1VOR0dMR21BbU9pcFpFck12QTRYdl92UWUyS0RVcXbSAewBQVVfeXFMTW45SWZWbnppYWw5eXNUdEQyYk05TWtDMnBRMjU4VUhURHBTdlgyTERaeUpDcXl5MlNJUVhXLU1SVXFUNHJHcUxtaVBEQmNLZmEzckkwOFlkeHI3NGJFUVBZRWVDcXNNcC1aaG42NS1Ka3BhXzk3SVQ5Zld4dTBOX1NQSlhBeEx0LXRqTkQ2VnlwMmFqTlkxQ2JoV3hORTVpRU1Ta01yVTVrV1FnMm1MbWpqa2JIZUNMYzhOUWxLYlRYUEhkTDVSZTVlaFRSVDU5SmJDdUVIRVlTNDdVeWV5UXc0bFdxNGhPb09rYWU?oc=5",
-      "fecha": "2026-12-08T20:32:21.000Z"
-    },
-    {
-      "titulo": "Deuda global bate récords, llega a 372 billones de dólares: IIF; en México pasó de representar 48.2% a 50.4% del tamaño de la economía",
-      "fuente": "El Universal",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZTlRa1pDdWxUZ29QNUtxWHZyLWtYYXRmcHJtTkYwQmxhdHJqTkI3SjNfVFY1MTNYWG5aT3VNdHdRUk8yLW1VRy1vWTZZLWtHTllrVWdFb0JNLVU4aUlNM3NlTzZHbmZKMDRqaEplb21HbzFHY29PS1pKRlQ0QUJHTV8wdXM4M0JyMmJUSjVCYWtBV1lwTkFralpyRmR0WmFJQmZXSHk2aFg4TkRPb0FqYm5CUDNUQVhwQ2VjU2VmczhlX1NYb1pOWlNzNFlHZWhWS2hpdnZaRTRKREd6VVFQWWpkMXlTam5HYlNZazhITXhEUzJDVzdKaWNpMNIBjwJBVV95cUxPTERlbkxITE9WeExZckRpQl9YS2d6d0tYNVdLMGt5dnlpbHVrbzQ3bTJmVUNQVnVva2YtOVRRY1ZYVmE2cDhkb25hc0JBSEJwX3dMV0NHV0ltX3pETDhFWEk4Z2wxN25NT1FHRTNHWnpkOFhkLVljNnVVSjI3cVd0dS1iZG5hY0FNVm4tVHNveTdWUEpCR3lmVVI2SXRsWHJzQWZFa2VvazRtb242dG1hZ09XRVpaSW54bEs5XzJ4TWpta2hQcVNiUk9sc0NNakhscVM3cUZEc29DTWQwNVhIWVByeThLSkVCVkUxenFlaVZqbjlkbWk1UmlxLUxhVkF6NmU3YjdycmxDYm5vcnZZ?oc=5",
-      "fecha": "2026-12-08T20:15:31.000Z"
-    },
-    {
-      "titulo": "ANIPAC pide certidumbre para impulsar inversión en industria del plástico; tiene un valor de producción de 377 mil mdd",
-      "fuente": "El Universal",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQckxyaURYaFlhS3JmekZaUTIwYnRrNmdERVJSc045U2R3R0o2d3hPcW5sVkotblJoV1hERFVkenpLcUxoMk1WT0FxS1FTcUt6TXBRbHBLVHZpQTh5ZktmMzJNckhWZThTMklFWU1lRDFNWnJFaGE5Z3B3cXRVT0FBUFJMckpTT3lFY0xKRXhnVHRrU21UWU1BVmZzbU9vNGN2aU1UTmZCd2JxelZMZGVxcXhUSVRfUjI3b3lnSm9XV25kOEhEem0xUmtqVF9OZEUtY2xlc3VOOTFhWE5Hc3BmNllyNkJZV2hremlsR1hB?oc=5",
-      "fecha": "2026-12-08T20:06:06.000Z"
-    },
-    {
-      "titulo": "Aumento al salario mínimo pone en riesgo empleos, señala experto",
-      "fuente": "El Universal",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUmUwa0NIR1RxTzdRTkxSdGhTZzRoUWd2b2tOSlJ1R3VVcjRmSzBUUFlhY3RyYkFJdE11b2ViMFVUdWY5TUtVSzFqWmlDWHVNcUMyU3lCOVJTbVBVUmxOUlVHTGhQaENYRTlEU3ZQSUh3UVVaZVFEM1NjaFNoTnZ2RnBJZmlfZEJEQ1ptOWxPbUVhbVBpNW5yS014OGg2NDFxRW1aY1J3eDRPNHU1OUd6cGRIYmRVWUVCTUhrQzFQaHByclh3WlZoVVpiSE8yTjBCTU9MX9IB6AFBVV95cUxQOXd3SVVNdlo1cTFVbm1FMjlfMWdZSmFfVVI0NTd3b01NWW1rU0tMN3A2ejFUWXBPMnliZFd0UE0xMnlHVVpRLVRmdlJmaGkxZ19jWWp4RGctNUVRWnFsd241NEtrQ0FYam1qcU9yRGVwRktWaGtvMGZFQnhETjFHTWJyaDg3Zzg2LUY5LXRqTlNENXNyZXhFU3RLXzJvVG1GdzNzdGdkRTRYZ1pkMEFGcjY4UF9aY1QtRzQxcWsyakIxamM4emJWNUgyTlpmWm9uamZ6ZU13VEhQckxHT1ZGQ240TElJUzhz?oc=5",
-      "fecha": "2026-12-08T19:51:08.000Z"
-    },
-    {
-      "titulo": "Tamaulipas, segundo estado del Norte de México con mayor aumento del PIB",
-      "fuente": "MILENIO",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcEhudUxoLWxCUzhRZEcxYnZfWHQ5aEZBVE90bWdwVEhFY1FSRVhhNC1uclYzb0pUNU12d25MUlBISllhREZrbkR5VzFUTTlOZXZveUxRb0poR2dXNV9xc1AxMV9SSXMzZmIzTlBCT01EOTI3ZWJZQThWN3F1R3dSdC1R0gGCAUFVX3lxTFA1blhjZ0xNbUxPVDd1aEFKOWhjZm9Nd1hqTXpLNzlFRzFManVLWkk0Ui1uSGZfRmY1X0Z6UFlDbk1NcEFRWGxTUl9yMW9NdFFqZVQ2dHdKdG9oRHJpeUdwcVNKRmczVEgzZDM2dW51dmdMb3BoaVpSUlpOaXZ5dkhscEE?oc=5",
-      "fecha": "2026-12-08T19:15:00.000Z"
-    },
-    {
-      "titulo": "YouTube, la plataforma que se ha convertido en el semillero de creadores",
-      "fuente": "Forbes México",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDBOVzQxdUk5SVAySVZGRWtrUXFrMFhHSlI0eFBlTEtyR2k2YXJvTFpLeXFGZndrenVxUUlzdDJFTFBWSkpMUlpXR2xueXBkVUNlUkNRc05tXzRERDZ1VkNJOGtFVndrNzk5WFNhbS1rTnBLUVFyQlBHNnN4WjM4eDVucm1lMUpKQXF4cVZ4S1lGSjY4OURFeE9B?oc=5",
-      "fecha": "2026-12-08T18:32:00.000Z"
-    },
-    {
-      "titulo": "Economía busca reforzar controles a productos de la industria automotriz en México",
-      "fuente": "MILENIO",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODRlSjI2ZnlERG9QOWJXcVdQU2V4eG9YWklGVDdhNG1RaUJNNGJ0UzJpeXZNWFRodHlta3JidlI5d3RzUEdQN2p2Rnhkak05WnNpUTZiblViQlFPVXJteVYzXzB1QU1nY3AydWJ3UkZTWERRc3ZtOE4tYUNOUlA2UXk3Wk15T010Zk94cDhJY2ZFWDRXT1ZUeVd30gGaAUFVX3lxTE9DT0ZSLUo1eXpEdFdtNlZUVUMzc09ZMDRfeGZJeVFSeWwySGJEQURvN0h4bVdsT0xkenlyRllCeHdKUmUtdHJUcnJNOFAtT2lxYzRWbVlia19LOTh5UzFxN1hEb0kxcFppWEZrR3FQaE9IQzNHS3ZJX0x1QXN4YlJncGQxdnFWYTBCMWVIWnU0OWR5R0lGTW11Y1E?oc=5",
-      "fecha": "2026-12-08T18:30:00.000Z"
     }
   ]
 }
