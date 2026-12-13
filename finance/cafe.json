@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-13T03:42:31.706Z",
+  "actualizado": "2026-12-13T07:50:08.292Z",
   "notas": [
+    {
+      "titulo": "La disputa por el salario mínimo, escribe Darío Ibarra",
+      "fuente": "El Universal",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ2dyd0t5alZ5dXp4ZUJzcGhOUEVFNC1YLTBWN3VKT3FGb2ZtcFpNdnNNN0JyQ1VVeXZqQ3Y4Y0lYRWpobkdFRjMzZFJJQ0gtTlp1M2hHSmFZWndQTmNINlNid0F4bFhSTDloOXlpVW5DaEs1b2NlTWwwTjZoeXVUVFhkS2xwOFBXTHdWZ1lB?oc=5",
+      "fecha": "2026-12-13T06:54:47.000Z"
+    },
+    {
+      "titulo": "La historia de la meta de 3% para la inflación",
+      "fuente": "El Financiero",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSy16YmRpUk53RzNaanYwcXFZTU9IMndWY0RyY1Z4YXBaaUJucTZUc2RwTkg1c1hSRkRXOUowVWplM3NGMkRyUGpabUkzcThGZWZWbzlvMXJsNC1nejVBRFM1bm5aYzVSdHI2am9PS0RhYnZxVmt1UklpZlV2UDZrcFh4VkZRNVp3RGRSNkwyVXp0Wk1haWE4N3FFWG8wcW1QdUJvT1RHcHg3UFFCTlhwUy1WYzY?oc=5",
+      "fecha": "2026-12-13T04:03:00.000Z"
+    },
     {
       "titulo": "La USTR propone medidas contra México por exceso de capacidad industrial",
       "fuente": "El Economista",
@@ -81,27 +93,15 @@
     },
     {
       "titulo": "Independencia económica",
-      "fuente": "Milenio",
+      "fuente": "MILENIO",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVDRYUmt1QkY3VzdhWlU4bjVIeEtEWm4xajVmOWZkWHRJNXVUNlJCS0pIdEpWdHFDcGdCd2xDTEtTZ2RFY3p0TkItQUZhM3VHTDB5V0dOSkJIT0l6ZmFkMy1vckNHUnJXWjltdTUxS1k4Q1MtM3FoakNMV0dVN0wyV3pGZmRmcGVEYi1n0gGLAUFVX3lxTE5FMlZieU1pamlEOWt6c3JZaC1mNlBpZnRxUWFLS3l0RldnTXpTcnpFWGdDRTh4dEMxV3lqZjg4eVNsN1IyRW5SZFQ1WmFrZmhPRFEydjFWZ3VIaTRQLWlHb2FqYTYxT015VU9ITHlWR0k0QmNMVlc3UFJEeHNMUXJuWG1OQUFnUHlqWkk?oc=5",
       "fecha": "2026-12-12T09:30:06.000Z"
-    },
-    {
-      "titulo": "Gobierno municipal ha distribuido más de 32.2 millones de litros de agua",
-      "fuente": "El Universal",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWEpNS2lXc2p5NTF2ZU14RF9rcE5TWS1aZlF0RTVsQkZaVkU3eHk1WkRObXZoQU10SjRabmhtZGdyd1NuTUhDQ0RSSEhMQm8ySmI5a2pLbHZOWEhGelVBd2hKY0dGUWhwbERpSl9kcFNZaElzZHRBMVU3dzJERHlvUWhKTnFuQ2JMWkdORUdVVTdFX0pFNG5nQ2hzSFFoS3YwZDdmZi1zcXZ1NlZzUUg5ddIBxAFBVV95cUxPVjBoR1JIbWM0bTY1UUVTZGpBQ2Y3NFE2YzlnbW5vR3EzeVJtRUNERFJxN0dqcGZabWh1MjluazB6VmVzdDM1Z0ZfS09GdXpsSDlTMHdlbWZjTk1Ld2lSLUFRMzNSamJjWm1haTZzMG85Sy0yTHpLbUZHdllXUE9PYXAyLWl3SlByQXlrekkxUnBtR05OLS1kcUN4R3FxNFdIVWVIS3gxOURCV2k5R3pUOFdEUjZXS05HbUpNVzJQUW1GcGFo?oc=5",
-      "fecha": "2026-12-12T08:28:48.000Z"
     },
     {
       "titulo": "La economía no tiene ideología",
       "fuente": "MILENIO",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ3J6X1pjTVY3c0lnSzZURFlZS0tmU1dqcHNOVG5abHdHb1JuZzQ1RFRCdDFkSXdfdHB2NGtNRHJkTDVlTy1OLWpJd3ZNSkd6djdfaC0zbTRSXzhBWmFpeHRuczhsRS02MUdoQ0ZxUUY5SC1Xdm0zWTBtTXlCeFlFQzhTVlhkY2U0Rk55Z3ZHdVdpUXZMU0U3UXJsSW0tYWI4SlRV0gGjAUFVX3lxTE00cUV1elNlRGdhdDV1UV8wd2NFakEyVFpZRFVrMUJlWldxVl9KN0dTbVpYZXJBX0RvQTNEeUFXYjJPeHRrWE5uajNTZ1gwdkc3WHNBbjE3czladkVwZzNmaFFCTkFJYmVpUUMyUmJqVzc5TmpDUWVlclY3SC1SckU3SU9QR0RyNUFJVlVVNXdtNjcyT1dkSDhNY1NZajhRQ0IxbDQ?oc=5",
       "fecha": "2026-12-12T08:05:00.000Z"
-    },
-    {
-      "titulo": "¿Puede perder México el grado de inversión?",
-      "fuente": "El Financiero",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSWRkb3htMnBkeTB2SFBiYVdXQ1BGVzlTWUtfRUlocnJTczVOZExycV9DcnFDTEpibjJkZElvXzFhenAxSnoyNVRNcHlWaVNZM3dYYjItOUczNl8wZ2ZZLW1fb1NkdFM4UFhrWGxCbGFPSnlUcy1YUUk3ekZHYWVPdVBvdjcwYXhnUFhXLXkzUHFDZkpYWER0OExpOGt3dm5CZjdZZnNvVQ?oc=5",
-      "fecha": "2026-12-12T03:45:00.000Z"
     },
     {
       "titulo": "IEPS 2027 ampliará la brecha de impuestos entre quienes fuman cigarros y puros",
