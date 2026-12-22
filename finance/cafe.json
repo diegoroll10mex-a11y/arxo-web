@@ -1,53 +1,113 @@
 {
-  "actualizado": "2026-12-22T18:37:26.881Z",
+  "actualizado": "2026-12-22T23:38:00.323Z",
   "notas": [
+    {
+      "titulo": "La Unión Europea está dispuesta a responder a la Match Act de EU",
+      "fuente": "Forbes México",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU1JCeGRGOWRobmxHNEdyaTdRRGllMFdXR19IblhGLWFMdmxVVUZRZDFGSUpBcUxMV1RoYkk5cWtnUEJjWWMyN3NWcmlxUVBkRDQ0V0pSbWFJNTM2RngtZUhGZE9PXzNYUFRhQlgzSlE3bHJpRjZpLXZWeVU5aDlzZDFHZUFoXzM4cGhaV1RZNGY?oc=5",
+      "fecha": "2026-12-22T23:00:00.000Z"
+    },
+    {
+      "titulo": "Discrepan gasolineros con Pemex",
+      "fuente": "El Universal",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRm9rOEJON3VYdXZjQ2Q3UWdQdmZrMjBsQU9ZejR6T3dGVjRJSDhOZTVVcXNNdHpVZkxYZ1BobHBVcld5alRZakJCclh1OFVvOGl2OGR2VHd2RUNETnljOEZTaGFnb1V2VTh4anZyQXJfOFBmcV95Q01vY3VvQUd3NVdma3lyQlB6bGhBbjhuLUtJRWVfVzdQQXN4cjhYeEJLeEJ0SmgzRTNRb29oRnVhSjg1SVVsX0hiR29td2d30gHSAUFVX3lxTE5aWG9ncDJQX0JiZ3NURDZOYVZVb0FSVHlBWEJjcXlnM3N5cUthbW8wRkZSMmkzc1dxalVpTHNGNGNRZ25iVzRfbzJDZy1idE92WElzVThqMmdISFhTNjk2a3lIc2ZRVWVteXRKaVVzYmZyR3pxbEtqd1lSTmZqYzdyR1M3UHllYVpvSWtGaDAzUzlsUFFhUXJoakpJZVdCMGxiRHVCelF4cGV2QmpERS1zZFc4RE82U29fV2d4akNVMlZzanBuNFZ3UWF0VUU5TW1lUQ?oc=5",
+      "fecha": "2026-12-22T22:39:00.000Z"
+    },
+    {
+      "titulo": "Industria china de chips pide contramedidas tras decisión de EU",
+      "fuente": "Forbes México",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdGg5aEcxQWY4a0k3SzMyZDgtM0lpTUVGdUl1TFA0SFpWbGhxLS1TWm9fdmdrUjhqMlRPMUszMncwcVpGelBRVUdmVUpJN2hxeWRyWGlNUV8xWlZ0N1VfY0diU2pKQUJaQXU0M0xXS3ludGQ2RzhOeEF6UVZsWnpVSEMxZXpZdFM2a1ZiWnZ6RQ?oc=5",
+      "fecha": "2026-12-22T22:30:00.000Z"
+    },
+    {
+      "titulo": "La inflación y el jitomate amenazan la cena de Navidad y Año Nuevo con otro golpe al bolsillo familiar",
+      "fuente": "Expansión",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZDlxTVhuMXA4V2tmNkNvTFdHUHRuN2JrRFI3U1gwTDVfemE1cDUtOXJMVEdTY2g4NTJtVDk2RGN6OXpfejdPV1M2SmhfMXFyRHZaZTZHbFFrWU9yZnd1T0pxNzZoYkhPV2NwVWxOeVdaN2VzWnVwc1pndEtwMDNEREV0RFE5SUQ3aDdheUlzcmFDZlBDM1RyMU03cnM5QTZ1bi1pSkZoS2haTTdGMUVJ0gG8AUFVX3lxTE9zNS04RF9YaTRsdTFjaHEwMXd2c2x5WG9Kc0Q4V3ptS1dLNEJkVlNDS1I0QkEyTWNWRUNlQVJIcy1lYTlJX1RQQ0Jkb0sxazlWUEpZcmU5N09aNnlMTHpWWHZlREdHdG1QUGJpS1lYSHRtMGRBNURqTlV6Z0JFaVFIYVpXSDRqZVJuMThiVXpfaXV6UlFfTUlhc0tQR1JhT3lzV0trTXZUdm1iT21SRmJrWElLam5YYXk0Ry1s?oc=5",
+      "fecha": "2026-12-22T22:21:00.000Z"
+    },
+    {
+      "titulo": "Bolsa mexicana sube a contracorriente de Wall Street",
+      "fuente": "El Economista",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWlFUb3lBQ0hOQ0JrOTdfWmkzblhydHVILVlrVC1wTlVIZ2NsVzVlZFdwdi1zYkpvUVFHVHVKcnQybTczZUpsb3RWSnhObENodUJoR0pBc012UzZpMW0xbnVwS1ZxR3ZxLS1zbXpVTVJWamtpTE9pRnk4ZXR6TnExX0k0WVdxSjB3S25yZ1F4RGt3THdXbFE0aFlkZHI5Vk53ZmxFcWtWWmNJTVYtSmfSAbMBQVVfeXFMTXBDZmFrQzY3czFYUXJ0blo1cjNFNFNkbk5mT3pMbmdHUFo3cnNILTMyekNOZW92clhmeEE2NHdlMml0dmM3WGdEbGZjV1p2bUtVblR6NHBaXzFZSDU2bHNPSFFlVjhwUWJST2hwM0FjYU9nby1Qdlg4UHZvVXp2UVJxVFJoUkhqNzgwVEhHSFdtUlFTTXkxcmN5emZXdk4wejVMcG1UVi1JWWhGdWVUdGlaeW8?oc=5",
+      "fecha": "2026-12-22T22:06:13.000Z"
+    },
+    {
+      "titulo": "El peso se estabiliza por debajo de las 20 unidades por dólar",
+      "fuente": "Forbes México",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQU5ZeDdfT2t4M2R2UjFCOFRxcmRmMWk1YzJSR1lyZENHRTVsSFhNTnRuNmZzb2x2ZEFKUzlidUlYVmRGcWZfWW4zZ3RzUmUyZWIxTlFWQzdPSUN5VGtSX2wzVHI1QWQ0TEQ1SDNjSUN2ZDFsTXFucFdkOUxqQzNYdDNXRTFXcVBXVnowNw?oc=5",
+      "fecha": "2026-12-22T22:05:00.000Z"
+    },
+    {
+      "titulo": "¿Fue un error de diciembre? Lo que cuentan las reservas de 1994",
+      "fuente": "Milenio",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS29LZUwxaWVTejQ0QTVRd0VZWGdjbDNUT2dXVFlnYVl5TkFIZ2FZRXdiTmFrZEx1cmFjbE9qNHFNTnNYY0k1VGt5SU5fYVNzeENPU0Y5VzZJZXU1blZUVmdrMXUxWUFpLW9Nc29kN3dNRUlJSzdlUDBjZHlFRHVMcVBvbmFRRjVKRTdCUEZRZkM1YXhWa0lBaGdwSlVfb291dDlfM2pB0gGmAUFVX3lxTE9XdjZIUmFwVFVjRzUwQlJjeEtFdUVqc0tIc3Fzck1ubkt2WlpEZ2theFpjOTAwUzdOakQ3MjF2ZWZEU0dQU0RZb2lIdldLX29OazlGdnJnVV8tZDk5RlB0WlNxRlppV3VHbWVYQk5kdEgzTG15dGl2TEFfOVVfVUFSV1FDZ2tGcHFCc3FVSHBvVW53T1g1bjdXa3RvWE9LQU9LM19jcEE?oc=5",
+      "fecha": "2026-12-22T22:01:30.000Z"
+    },
+    {
+      "titulo": "Peso mexicano se estabiliza por debajo de las 20 unidades por dólar en espera de datos de inflación",
+      "fuente": "El Economista",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQzN6VjBaa0NwR05yaV9SZkw0X3RjSFhOOG1CbnRaMDNMWmpEWUZQTXBKOTJUVlBqZ1NNVnZud3RoZ0Fmd1JZRXBMb3hzQ3RjNHZ3QTUyYU5Wd0tMYkNOUTNyUkJvOUpiT1ZRRUFEX012cFRfVDI5UkhtRlFIdm5ZN2FHVFpvM2hpTzVPNWk2RHExSGZzUllLbTkzc0tSQlFCbmU4bkdOTUnSAa4BQVVfeXFMTnk2bFczX1VwS1RPSHlKMk5DRUJvLUpadjB4UkVzWmZMLW5faF9qeGNGdjFFZzk5YVJCOTk2OWx3dVBTbDU3dTRsZ084YUJhZWpfWEgwam5qREJIa0J0SFdVNzNxYkhfOEFnT1hwZ1VwbWVybGl1bXVWZnRLOWRWVWtORDkwNUd0a2ljS1lSXzRMWHNpUjc3a01GbUREUFdZT3lBNlNxQmhYVXR3eHV3?oc=5",
+      "fecha": "2026-12-22T21:49:42.000Z"
+    },
+    {
+      "titulo": "Delfina Gómez cierra 2026 con 67.5% de aprobación ciudadana en el Edoméx",
+      "fuente": "El Economista",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZjQySDhFMXNDT0tBMDB5SURmY05YNUZldk5XNGI1clgtY01FTGZxR3djdmN5aEsycE5pdGkzbHFaTkt3ZWlGbGgyWTBHVGtpWWc0NWlBdjhSekVxUVEtYTdnVExWSGluS3NWYUJaNkZsQ3hwRWMyXzlDa25FTHRwMWE2dHZZcTM5cmFIeHVOUE5uNkRuU1UtdWxybVd0bDFkVVJvdU5Jb1NhX2M1UGVIMXFVWjZQbkdvRDZUbNIBwgFBVV95cUxPb2ZVWXNyTzNmN1BIZUw5czFqMjhIQ1dzTDJqRUdjRWxjSVNSNXBzeTBkbjlfTVRFYzJuYWpKMWluY0dHanZOUWpmRHZSLUgtei03TVlSM3lrUmZSYS1Za3hIdFBOZDFJSU9mcnNfbDVQUmlpUTRqS0hlZDNmREJWWWREa0phbE5DNm1PWDJtcFFPZ1hmWU1ESE53R3A3aDdJN0FCbHQ0TVJnbTV2ZEJzcUN4QUdYdG9YWk5XRE1uWmxMUQ?oc=5",
+      "fecha": "2026-12-22T21:43:18.000Z"
+    },
+    {
+      "titulo": "Insumos al alza y menor consumo presionan márgenes de restaurantes en Querétaro",
+      "fuente": "El Economista",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWkMxSG9OUmlnNl9EOUh1T1dFalJCb2VtalhUYUR3SlItYnFsSnZ4dk5oOE1LOW54aE82ZUZySnRVVFh4WVlhVmFVTVFqelg2cl9GODlFdVozckdkdFRsVk5zbVJDaFBJZzhBd3pFQzRsc1pmZUcycmhsVl83S1JXbTB3bnRsem8zb3h4RlBpLVVDWmwwMmR0OTdKTnJHZWFyaVMxQXRmQWJTNG50VmszVy1QNWhEMnN5S25tYzNoV19uZ0FUMUg5UdIBzgFBVV95cUxPN1RvV0l1eVM2WEd1WjZKRnZsS01za0dUdm5Jd1lfb0ZxaTFzcUpEX0dpaVRpeW5VdEVVUWkydkwzTHJqWkZoelYya2hQOGhaMDJmUnllYXNuMUJUejBOOFdITE1lNWhSUGtfWXZqelgtajIxeFRkcGszUHZvVFhtWHJjeHBBRVlocEdIeEFHN0txeG1fV25OdmJnZ1hxUnRvR000Zkc4c29NeDNLN09hYW5zZi1JOWgwNE1mXzVYSWJfcHlxUmVtMnA4d0loUQ?oc=5",
+      "fecha": "2026-12-22T21:42:06.000Z"
+    },
+    {
+      "titulo": "Empresas de EU en México piden certidumbre jurídica y previsibilidad fiscal",
+      "fuente": "Forbes México",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc2xQbVpQSHBjMlgwSThuaGM5aUFSNHNyWkdaWndDUzkza2xhSkF5QnFESkNKUlhSbzJaRmdEdnJUREVUeHBmX1N4eGJFTTktUjVlYkRTX1A1OXFRYkVoV1pETEE5ZkU5dXdCTkxQQm05VUdNVzNpTnpIUC1ONV9VSFlWUk5feG9pLVVHbktmNno4V3FaNGFmWE12cVNQQlU?oc=5",
+      "fecha": "2026-12-22T21:33:00.000Z"
+    },
+    {
+      "titulo": "Flō Networks retira su oferta de 12,900 millones de pesos para comprar Axtel: \"No hay condiciones\"",
+      "fuente": "Expansión",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaU9PLUIyMWhUMUJFSHVCaTliQUFWVUlfWHBWUmdYT181UkN1Y3FOQmpSRXYxaVFPZzJXbVdVVTZuanhocTVhdU9hamxSRUNrcy1oVGY1QTZLUGk1eGt4V0UxR3I3MmlHR3JnMXdQaV9MUE9XdWRvdlF1UmMzcjVidno3eHpiM1XSAZQBQVVfeXFMTlkxSU1JYWhTM3pyaTR2ZmNnbFVsd3oxY0h3MTJuNWlwODRwNUhxVUpLTVd2LVBndWFzU0Q0MnpRM0hRWWNLOE4wd3VEcHVBMEgwaE5mNGYxVXBWcHhPeU5STWN0SG5GOVpxMlNaS1U3TkwtUEtxSFpEY0F2VFNneFFtdGJqTXpxNWZxbVRwWlNpbnFLNA?oc=5",
+      "fecha": "2026-12-22T21:26:00.000Z"
+    },
+    {
+      "titulo": "Peso ya anda pensando en los regalos de Navidad: Pierde apenas 1 centavo ante el dólar",
+      "fuente": "El Financiero",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTHozM3ZhZEVoQjdUdWlrSFJ0b2ptd2p2YzdseEdKbnpQNXVkYjYtWFVSTnNXYld5d0dEc1JkSnlUQ2syUTRSQk1kNGZkekpzOE9HTHBuMkQ5b0Vaa3Z3YXRmQU9zU1M4WHVOd3JCOV84Y3V4cXZDVkdfRngxMGpCbGMzTXpadFdzUUs5blEySGpfTzZhZW9sTlo0bFhzSFk?oc=5",
+      "fecha": "2026-12-22T20:42:59.000Z"
+    },
+    {
+      "titulo": "Pemex ‘cierra la llave’ del petróleo a Cuba: Reduce 97.4% sus envíos respecto al último año de AMLO",
+      "fuente": "El Financiero",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaFphOHY5NWRBUGwwMTB4QWEtcHV6NUI5b0lXZm9Gb3RoNjduZ0FKOEgzNENleTdMYjZDZkU1VThjdWItYm1SXy04Vk5MRE93azhDM3Etdk5MbDFscmc5SVptal9UNl8yYnc3YU5tUWtqaDVkSlJ0SlBmSS16OFBEYnpMc1VfempLcjY2cm5BVngxWUdicjlSVnI5R1hwVEtyejZzS2FFd1Z0Ym9PclFHVFZQS3g4akhlSnNTM3lWenlLT0J1aGFKS3p2Y2xUdm1DSWpDYzl6ei1GV3dMblZLMg?oc=5",
+      "fecha": "2026-12-22T20:28:04.000Z"
+    },
+    {
+      "titulo": "México tiene menos crédito bancario por habitante que Guatemala y Colombia",
+      "fuente": "Expansión",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdFBYcjc1bWpxYy1mYVJBa0JwV2NXX1RYZUdNSEU0WHd0bVlGSTlxT2hQNjhHbGZRa29BZlhZdFZtdDNic3lVMEtkOUZBcTMycmpRcVhuT0hrZE8tZmNZdTZJYVJ0NHAyVFZwNFVISWVJVUhMSHFtSFdJMmRJVmQxcXgyQl9ZQmR1Ukc1MnExa3BIWk5nc2dXaXI0Mm8wNEdma1AtYUltcFNGcHBBREsydEVmUDlSUGQ0cVHSAccBQVVfeXFMTzN5cWVjZUdfTGRUVFVPNzdUSjBiaU9qV1hJcE5qSDRTblBOZUNPWmdHbkRsRnlVX01HbUxJcVJJaFpBc3kwUGFpNnBvSGhTU0pLRnFOWmdDLVJwaUpSZlk5M1VhdlpTZUdrbmxWS2pGR3R1VzJJQUljSHBtcnBvaU1qVVloMkVFbE00bnR3WV8yZTJ3bTNlSzctQXdxc2ZBaTE3YlJjLWZlcXZnYWZwQ0NZN1dSYjBhQ1FQNUpYZ21od0RXbUw0Zw?oc=5",
+      "fecha": "2026-12-22T20:00:00.000Z"
+    },
+    {
+      "titulo": "Gobierno de Puebla fortalece protección ambiental con reforestación, saneamiento y economía circular",
+      "fuente": "Milenio",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSlpHRzNTa2xMNmcteDJpdC1VWDRLQkQzRGs0SEk0N2RrZGM3MUkzb3pLOFBRNzFXMGI3VWQ4M2laNUtLcVlXQWZCLWR5WUltY01qX0g4c3h6TGJQY1lfc1pkM2J0UHRwNk1tanFBZzhxZjczYWJHLWNFU2ZwU1NKVDhfUmlIRlNXRVQyUE5ERVdsSUxHZ0tYV00ySy0wZ9IBngFBVV95cUxObUJTbS0ydnJ2ejFHc1JXbC13OTl1aHhhcXRzSUpxSW1VY2hFX3haUWNNdkZ5TWNCQ09ubVpjOWRPZjJBci0ydjBxclVGaElvcmdrSDdkRnptaFo2bzFjNk1aMVhIVXBjOG9qUU4teWJ1dFlHTjZWQm8zLUpKdnhNSGlRUXlGMHhLTTZHb2NwblpVS3pvZ1AxNTVXcFZHQQ?oc=5",
+      "fecha": "2026-12-22T19:37:00.000Z"
+    },
+    {
+      "titulo": "El mundo cambió de rumbo: El G20 redefine el poder",
+      "fuente": "Milenio",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNm1aMnIyZlliVW5qaWNuZnFkT18zWXpLcXdNcUlZa1FMdXpyd3ZQR2JESy1JVmIwMUxrdFg2M1RoOU4xb2MxUVJ2WUdGZkY5NkJQdWNfYUVOdFhHN3R3TThsbVNYekZaYlEzd2F2RzF0ZWNReVJabEExalFpRDYyTWpBMXNhNElJYUYyRDgwT3ltakp0QXpsQVIzYm5CdDZBSFNPMGR2UGpYTGg3S0tnU1hISdIBswFBVV95cUxOWXpDZ0UyWU43N1ZDbndHQUdPemI0SFZLcUc3bkFoaTBFSnRLTGFKM1V4V0IwNHhGeVpoVnZmdjZUUG9EbnZLYnZNZ2ZGcmxmeHk2RzRrVE54bkZtMUdyMUhmelZjemhPeUl0QXA1Y1A5R21idzFYMVdVUm5zelRzZ3duOUFLcFJ3M25hMmstU0Y0ak9jT0RqcnJ6VHJvdmtpc3ZVamt4M3RjOXlTQ2lkcVVOUQ?oc=5",
+      "fecha": "2026-12-22T19:07:37.000Z"
+    },
     {
       "titulo": "Advierten riesgos para crecimiento económico de México ante incertidumbre comercial; destacan solidez del sistema financiero",
       "fuente": "El Universal",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPYnozNHVjZ21FaTRSdTNPWTROcDVKVzZ0cEZjQjdHZkdwSFpzNktfS2JraXlKTW5UbXlDSEgwNzBldTFTUWFkT3p6MFVmNkpOSnRhd2E5bEhQUElCdWZDLXFjOFN6OV9LeXFidGVfY2p0ZXRkcU4tTjg1bFBxQzhfcldJYVFJNWtzRERDdjVDQVk4ajA2Z2llWE5jLUdsNTVXcmtOUUZPLWNvT2dRSUJkUzMwbDVZeXlibmlZTDZicy1CdU83SjNrMjU3R2pLMVgtQW5YdFhMVVFHSGFBRXJrOVk5NzlQTXQ2R0prZGJYLUY2ZmF6VUHSAYoCQVVfeXFMTy1oZ2RsdUpNcC1OY3AtS2toYWtBSkZ1VzVWeENtNXdMY0Rha3B1ZlBNQ2xydVpwazBiMENnNEFGT2lFXzRQYzNRdWNsTE5PUjEyUnJKekFVR2IzcklFV3lCTVR2N21nOERjTFpENEdJTlQzU2hOS00yRTgwbHFWZldqbUVNY2UxaTVEV09ma0tEbTBwWE1BNjJmUGpKUjZYaXIzYlRMZEZZRXVxWjRtZEt4aWlsTHZyMFpPTXF4NUtYYTNUSTFUbmFhMzhKQXN6d2pYallGV054ZlgyWVFURXV2ZXU4XzJZcENSdl9TeHNtb1pMeG5sTmUwa2hfYkJJUnlLVXRuNk9MOGc?oc=5",
       "fecha": "2026-12-22T18:27:51.000Z"
-    },
-    {
-      "titulo": "Monitoreo continuo, los nuevos sensores buscan llevar la salud del consultorio a la vida diaria",
-      "fuente": "El Economista",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeG5WTHRnNlpNLUhHTko2aUozcnlLTzFlVWpjUzR4QVBBbi1sWmNoaEdFbWdsTWxEV3FwZzE2X21NRExzRUQ4RFJ2c2pGdzB4TmgzVjhveWpaUVRSTVNWZ1llUmZzeUEtU2ZabW5oOWZLeGVNN3lZQUQ3MWI3SEI3WjVVVjFnMXFDay01UnJka002bGg5OVVaTF9HSk5xR3l2LVBPenBOWUROTDVLMmlOVFcwV3dRdmZabm5XYkdzOFBpWVExS1NhdjFZS1NYOWxVQ0EyVHRjSHVWbmvSAeABQVVfeXFMTnBtTG94WFYtR3Q1eUVlRDNwWUd5aFNoakZ3Ym5pbTBhcWxWQV9wdllpTTJYT1dFRHprbmQyNlVTUWFoYmJjdFdsS1B6Q2ZpTFBXV3dBZXhVNEdoaThBUFJ3QzFTeHFueC0zLVdJaS0wcDlGUzFOT29IcnhmMzZrRFRubENueFZWbFZwYmVfZmFLV21mTlp3cVVOaWhGQnRnUExWY3B4eXNoekducHhsZ201aXd3MkxwZ2xxZFF6dE1VWEhJdl9xQ0RKcGszUnQ2bmRDZUZBUU5DU0kySzIyelE?oc=5",
-      "fecha": "2026-12-22T18:22:21.000Z"
-    },
-    {
-      "titulo": "Municipio de Querétaro mantiene tendencia a la baja del 4% en la incidencia delictiva",
-      "fuente": "El Economista",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWXJMRGFSeExPdkZMSHFjcHpUWGRBelg3WkRabDZLc1JLeUFrVkhTbnlwRl9pZ2Vxbk5DM1kzS1JkcG9xOTNrSUNOUXBaWmZ4ZWZ1MnRIQnBNeXE5QjFfLUx2X3J4RDJaajM0OVpwbG5VV0ZjZ0cxUlppSnExcURTS0N3T1I0Tm1TdDhMYklPQWRmLURQejJITTNELUlGSURmRmFOTHN3SHp0cUVpVDlfbTRzTW9pSkIxUGg3Vm9BQjJnbE14LWYw0gHMAUFVX3lxTFBiLURScG5Zczk3SmgyMVhRWFpJRzYtTEpGZ1JWajdSbTA5bHZYU004Z1AxV0hmNjBhT010bUNYc3l5bTZEUXkxcHBpS3lUUmlPQVR1S255OHM3ODZRcTlvYWZqUFhwaURieTEwNUYyNkM4SlgtTGpUVm9lVWJ4N3loVlNlLTEwUHUtSEJVejVsNmtXRVF1dmNUdHZtZzM3bnRHUmxuQW9pSlVaRV9HWFNZeTdnRVNhckY5UTVyajl4SkVaRHc1OUhHLVBxNw?oc=5",
-      "fecha": "2026-12-22T18:06:04.000Z"
-    },
-    {
-      "titulo": "Año Nuevo 2027 en la CDMX: ¿Quiénes estarán en la fiesta tropical de Paseo de la Reforma?",
-      "fuente": "El Economista",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcnhhUjJuWTBuZUNCTmp4RjQxSEN0RnhYa3VLX200amwxanczTU1kd0VoWkxSV1lxODl1RUJfTkVmOWotNW0tTzdJMnlUcWc1OW9ZUVZ3aGxETnJ0QThwVjhhc0h5NnlvVmNsbzNWYy1oMnBYR3Z2ZXdpTzFxVnJKUGd3YkNvcmMtUldzUHN5V19ZbVlYalAtQ1VHVFU2czlnNXF4YTJyR3pNb3hPZXBTR3g4cm5SU043QU9hWEdsdnR2QVl4elRDWjhR0gHPAUFVX3lxTE9fTTllOHpSRWdpNEhILUszdS1SeFpaNzZYUXJ0UV9PMUR1OGZKZHN6RnVJMmhGa1BKSno1anFtMy1UUUk1RTVsUTZ0X29pRERkMlFBbHhoSFZDaHh6SHA0Um16OVBEclhsU2FUejczZmJuUGpWblYxQ05waUtvMm9fSk56TFozT1hQTnVLbnk2OEtON01rX1BUOVpHd1BKcUtkSm1saW1CN1ZvOUZJWlA1MFp3SDljWlk1Z2E5ZDRUek5GcHBLWEhReHhaZWxCYw?oc=5",
-      "fecha": "2026-12-22T17:46:38.000Z"
-    },
-    {
-      "titulo": "Comisión Antimonopolio advierte grandes multas a Viva y Volaris si incumplen condiciones de fusión",
-      "fuente": "El Economista",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZWktRmVnUFdmZXU3UjFzWU9OQWQyUlBvblhqZWVycnJ5d2JCT19LaU5qRnFlSzl6ckFxTFZBczBkMFF6bDdzd01ZNGJoSVdBWC1JZVV4S3ZRWVRvaXNocUV0SHRwdzFJcjhRamg4QzBsNU56aXNsM1hvTzNwLWRtakw4UnpmQXl2ZlUzUXdoMldxQUpvZGJEMmRDVGxVLXk1ZEZ2VG1SVlNtQmtMaUJ6dGs4TDYzNkxuNnRkU3MzR3B1Q0EzQTAwY1VtbmlSX0huczR2SDQ0dFdiZndwUWR6V1M4MTDSAeoBQVVfeXFMUDladnRYS3hMWlZFa00tc0RkcFppODZiUFg2Ym9lMnd3bV9ZR09EdzNLNXRCYnpUSWMtSjFybGtOMXdQbkU5YTJCN3FDVVVsMVRNYS15emhXVTJOZDlQQjkyN0hnX0p1WGtRQjBEZ1FzaWZOWW4xV2kwWFpyVmpSSjBudkhXUHFNd2I4VmJ2eEpMamFtbl9QZnhDRVhCbkdXRnRxcFdNd0Y2VjBkSmlWR2YtRU1tcTJnZWc1T2haR28xTUFnMk5UUzNqUkxmbjNmVFRJTVlUdEpZRnVna0pLVU1VQzczN3lOUlNR?oc=5",
-      "fecha": "2026-12-22T17:44:43.000Z"
-    },
-    {
-      "titulo": "EU endurece legislación sobre control de exportaciones de chips",
-      "fuente": "Forbes México",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMlZUdlFKT2hIdnRtdzJPWXJuVU9xSWtOWFdyM25CZ0VfVWNTX0RuTXRDZzlKenphNnVaUlRJMHplY0NaLUQ1elRlaDJmLU41UWhCckdDT2tZSkhaaHloaWhtMnN4aU1YQVBSLV94MmxFdDM0NHRPcF93SnNjTWFxZzNDWkFwR1lLS3daTTgwdw?oc=5",
-      "fecha": "2026-12-22T17:35:00.000Z"
-    },
-    {
-      "titulo": "Trading e independencia financiera desde la perspectiva del bróker Elev8",
-      "fuente": "Forbes México",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWmV0R1pURG1icHdQakJuTGl1eFRLdXZlM1UwLXQ1ZXZXbkpUSDU2Q0Nlb1REbDRIWjNWcEdQYV9qaEpQZkVxd0pjbFM0MDlheUhuano2RXc3S2hwNmVWbHlkYnh5S3dVV3VlWkFvamkxbFRvSDV5Uk5SVWxfaUwtVWQ1OHpWZmFGd05ZOUhJTmtXQzh5UTN2WjQ0ZmFuUm8?oc=5",
-      "fecha": "2026-12-22T17:08:00.000Z"
-    },
-    {
-      "titulo": "Las bolsas asiáticas caen tras la ley de EU que restringe la exportación de chips",
-      "fuente": "Forbes México",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc3R3U2RZSXV1dTAwRWNuM2tGN0E0b0tOR2lRWWZLeGNlTXNwSjlvMzBoZHFQckJVenZ0YVpGeGxCbkx2OVU0TzFDZi1yMllEeTV2WUdiY215cVhxU1lBSURoeWs2WWZVcmR4Tk1RaHZNbkZmdk1DTmw4XzZIcEp3Mm1PcHlCeGI5RGNCOWFmbVNIbXA0aW1YQWFTRS1HUXBtMFdIRDF3OA?oc=5",
-      "fecha": "2026-12-22T16:30:00.000Z"
     },
     {
       "titulo": "Hacienda subirá el IEPS a las gasolinas y los refrescos en 2027: así queda el incremento publicado en el DOF",
@@ -56,70 +116,10 @@
       "fecha": "2026-12-22T16:20:00.000Z"
     },
     {
-      "titulo": "Peso mexicano, sin ‘regalo’ de Navidad: Retrocede ante cautela por tensiones geopolíticas",
-      "fuente": "El Financiero",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTHozM3ZhZEVoQjdUdWlrSFJ0b2ptd2p2YzdseEdKbnpQNXVkYjYtWFVSTnNXYld5d0dEc1JkSnlUQ2syUTRSQk1kNGZkekpzOE9HTHBuMkQ5b0Vaa3Z3YXRmQU9zU1M4WHVOd3JCOV84Y3V4cXZDVkdfRngxMGpCbGMzTXpadFdzUUs5blEySGpfTzZhZW9sTlo0bFhzSFk?oc=5",
-      "fecha": "2026-12-22T16:16:53.000Z"
-    },
-    {
-      "titulo": "Acciones de Nvidia caen tras aprobación de control de exportaciones de chips",
-      "fuente": "Forbes México",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGlFVTBzTFVHNFE3Z2piR1M3aU5nSjJFeWEwNXRtYnF4eXgxbmdTUS1YZTZ5a1JjY0RaTGJwd094NXZaanZqM3UtOWJKMVNOc2ppMzBaN1ZWU1gtTVBvMG1UZ2Y2VFBId25KOWdGb1Y5TnowNDA5a1N5a3R3YW4yZ1UwejQyTTk4NDViWjA1c2xWRmRnOGY2UjBnNDFtOUxl?oc=5",
-      "fecha": "2026-12-22T16:16:00.000Z"
-    },
-    {
-      "titulo": "Esto debes de cobrar si trabajas el 24 y 25 de diciembre: así son los pagos de acuerdo con la LFT",
-      "fuente": "Expansión",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZUc1UmFPWnlibGVDRURHUEE3bXNENHo0QUp4d2FmMHcyRm9KODBWQWZBbVpfQXhTcy1LazIwWnpUb21VYkFZUk5GUVF3Q2pVLVpXNllxZThLdTFLNEpaVkhkSUI4aEZGV3pNeHJzXzQ0Yy1xRE5ILVdrNXRQeEZiRGw4bk1YSmIzWE9fdF8xVkxhWlNQdFZuYWh1dUEtVXNXckZpTWNHc0JibXJoRVlv0gG8AUFVX3lxTE9KNGUxNkpwT3B4N01NMXhfYTF0Um5LYTd0LUY5aWlPNm1ORl9Rc0p3SFdlUk1JTEFvWjVXb2wtNmFCb0lIcU5fS2xOZ3lYeVRrdGRKVkkzUWgxOVdNcVhLQzdVQ1lHX0NOR01GdkNNSHZlNi1ZdHFLZF9ET1o1Ni1uOEJVRjlMX09hZnAwTnpVU3RkSFprTVNzUzRwaW5ZQXNxQ2swNWNrZFY2UHU2eUZwTm56dWc0a0xuQlM0?oc=5",
-      "fecha": "2026-12-22T16:07:00.000Z"
-    },
-    {
-      "titulo": "Multiva fomenta la colaboración intersectorial para el desarrollo de México",
-      "fuente": "Expansión",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ0xzRXU1dmFjQ1NqaW9vTUpXXzczaE1MMHozRTlaZXBzLWdyM3gzTk9tM18yQ0tWQjF4anFsSXlDTWpUSXBKMklPM0hER3FibkRPRE5lbWZycGxjTEJaOWMxcVBkcXVKcWQyUTdDaUdOUlJSaE5YUHNDTVZSd0RmQnZRRzk1a1IzcVJPbzFfUG03YTNucTlPT0hUUEZ6S3dQalZMVzI4VzdCak45S2N3MERhUDFtOHPSAcQBQVVfeXFMUHNmSHBDR214cE5ZMUNIX29yV25rS1Z6dWJzTTZvR1psTGl3ekJrRTRDb3FxQ2swMXVSaGJGWEpHbVNudEZDZnY5SE1qMGlJN1BuTkxSRF8wRUdDTjZNRGpKX3dJak0tZ0hTSGtGdWVJNWZfLUVCdWV2Ml82MGI3YVlrM21oUUp2N1V4Q1FTcDlwdWdjY3RWbUd2RzFfRGRIRVdEdlFZNFVIX1hlbjVXZExFUUFlWWxVVmVnVTFmUTRmR1pJTg?oc=5",
-      "fecha": "2026-12-22T14:20:00.000Z"
-    },
-    {
-      "titulo": "México aprueba fusión de Viva Aerobus y Volaris: Precio por asiento deberá ser el más bajo de América",
-      "fuente": "El Financiero",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdVE0R0FVcGoxSjlzc1Axck5aWlIxYUZ4ekMyaHk5aDJUajBaeWdjVklCVmd3Nm5WRzdIbUVQMzl6Y3l4Tmk4ZFNLcnlZTXRyaHg5Q3FlamFlajNVUk5NME4wNk53SkRyUVJoWGZGZ3BfeWMteHNZZGtIa08yb1VFUDg0QTFJTVRLMkl5ci1HbE1HalVEV25ZRzVVaHhub0dxb29BYVJyUzR3Z0VpR2ZpeUdMTU1GMDA?oc=5",
-      "fecha": "2026-12-22T13:37:42.000Z"
-    },
-    {
       "titulo": "Seguir fortaleciendo la relación comercial México-EUA",
       "fuente": "El Financiero",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeE5HdEpLc1B1Uld3QXZ0TERrZWdYOF9tUVN6RWhQdVp6UDM3cExxdi1CUlpCTmUyTlUtcV9GVWxiZndTR2dkNmxKLXhlTGxFNEltYWdOMDhzR0lRb25uNmZPcFhmQU5CTHpRSjFSX0xsS1Bsd0F1b3JBYXNzSS14U0dfTmI5LXRZSHZuZnFSanNJT1gzbDVFUGV6ZTIzalFEbnhaUlVPaTVPOWcxNUZjWEhxVzVxdXFLVlBYdnFINjc0SnR5?oc=5",
       "fecha": "2026-12-22T12:07:10.000Z"
-    },
-    {
-      "titulo": "La mitad de los pacientes de hospitales privados en México paga sin seguro médico",
-      "fuente": "Expansión",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX0RuN2pvTktZS2x4amVoc3I3WFQwRWd6RGVwZDkyVTZBRXA4RWY1eTNxOTh2bEgyRlZRY2hZLVZrUzRmcUt6dkZMd3JRTTktLWo5V3FMRVJaLWZDbjhuVVZTaUw3cE5vekdiOFN0c3dhczYtSVMxTEhXOXlRRWFlQTFRelpOYldQMXk5OHI2WVhFUHRGVDJOREJ6REJIcG1CVWp4TlVCS0E3TnF6MWVXb0x4R1ZYN2hq0gHGAUFVX3lxTE8zeDRrVVhTeWJrRU43bW1tcTRJekh5Wng3YWRiVGFhNDU0SFBxVDZXZmZoYnpjeU9UaXFSR1JrQkZMZzFRMXhpcFphNTFUY29qejlHb3pGTFN2NUQweGZaUk9YLTZyZFlCOXN6V1ZjMGlQSXptWEk2QUxRX0ZVS3prM2FYMG85TzN2R1N6ei1hTHhPZmxLczFKOG9HR2FtbDVTOVhBamQxckRaR3BSX08zd3JvR0l6R0M4bmVRSjExenNVWGpkUQ?oc=5",
-      "fecha": "2026-12-22T11:55:00.000Z"
-    },
-    {
-      "titulo": "¿Tienes tanque de gasolina para tu empresa? Este es el trámite que debes hacer antes de 2027",
-      "fuente": "El Financiero",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOT250OWNBRFhiWWFjUm9FM1N4ZGlYTEJMRDdPTFN5WDNMb012RUFmeEhYb0RHZ01jSlBfbC04VTlqcFZpTXVCZzNiamo1ZlJnX2pIamlQdUI4UGpqVzlYVkFqWUgtWWtlNXB3cU5WamhZQ3JGRGNVR0tQQ2NPTmtXbDlPVFNNQXV1U1JuZzJ6OTJmQ1hjc3ZVUl9nSzJmOElHQWY3SW1KbWp0dnVicWFNMnRNRWJ0VDRHbzZsSzJlTVlfdnNGSVZST1hCOFNoeXA4bXlDdl9Id3ZpQUE?oc=5",
-      "fecha": "2026-12-22T11:54:09.000Z"
-    },
-    {
-      "titulo": "Tráfico en el aeropuertos de CDMX sube 2%",
-      "fuente": "El Universal",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa2ZoM09GNU5GZ0dDT2Z6dkJOcnJGUWk1OVZOZ1NnYkd4dnJQVDZ1SXBjWVVlUXc1MW9PTDRrQl9TZWtUZi1VbHJFNlN5MVVZTVBEMkxzeXlKZ2dWQnpqVmVCc1FGY09ZTkFhLUQwWWY1bUYzNEhxS09qVld0VkVfQ0hLTDFsd2lmd2t6d2kxTVFKRmR6bFlENXp5amJ2NlIwYmlmNGotRTcydm5TSHpF0gHDAUFVX3lxTE45Y2JZeXl4Z2ExcUt5Q3BSY0tLT3dGOGFYV3FqVWdlUnpFUWZCa0FKa2cxMGJURGVXbVo4SUtrME9iR0VEOThQajU0V05NR1NXQWxXbWhGME9HWTRUZzBSbWNrTTJ1ZXFSLWdmTlRvWEdWd0pyYTV3MGdjcGVLTXdwbERDR0xEdDVzU0cweUxSTUdHbmd3MndrM0lGaUVBbVpYWGI3cjZrUDJYM3lOc3N4dWo0WS01TU1FUW11R1JCUV92MA?oc=5",
-      "fecha": "2026-12-22T11:05:04.000Z"
-    },
-    {
-      "titulo": "Advierten líderes empresariales de más informalidad en 2027",
-      "fuente": "El Universal",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTVVlUFFTNVk3Z0RtOHFHcjFWa25BbG1YNHhsOHgwVE5ubDJ4b2lYWS1tVWJpRlNNSldHZmN6ekxCZzlRRkFONFVzV3duQlBvaUZ5ampmNDVpTV9oTFR6eks3cWNiaEt6MmRDby1qcXEwSmJrV2pqdW1GQ0FKMTBnaF9UbnhCNlR4WGhsZkxTZkxnTVU5b21tS1RxbWpPMFlyZmFRYTNPcWVfeXlaSGRROXlVZ2hBdjBlTEFiTzVXVk95S2NMUFl4VWFvQmlCeHZfdTNLUnc3UXFFdnA5bnVrZ9IB9AFBVV95cUxPOGVLOE84TzZwS0w3bkhFeU9XczZOUHZ2TVdRNXp6dExYQVJxVHFfYXRza2xSR0VSY05RRU5xajFGeU9BM2ZxU05naG5jNWt6VDhiTVJLR2l4X0JGRTRqNV9rM09VdEZQV083QjZ6UTd6WlJEVWtBZzR5TTg4RDNpc1FRV1ZpNUxXbW8wVGdITk15RFJFYUhRblRrQzFkU21tUHNSNXA2Z09Na25RaXJNRG91eE11djBQblYtWnlnYzFSc3UwaW1wNFBMTHg0OHVtMlpWT0NVbzB1RE13SExiaUlEN0RRYkVSTmRUSkRoVEZiUmVu?oc=5",
-      "fecha": "2026-12-22T10:57:11.000Z"
-    },
-    {
-      "titulo": "Ley de Rentas de la CDMX: ¿cuándo entra en vigor y qué cambia?",
-      "fuente": "El Universal",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWDVtdzFRclVNTjBZbG04clY4UXFPc2VKdDR1UzBiV0dRRDd1Z1hoalIwZm01c2FvN2hfNzJZT3ZQWl9LbGxnS1VvN0RFUWo4R0RwMzVkYU0wcmw3dEc4RERpYkh3ZVRVZk5CbTR3NkNTODhBcnQwY1gtUGQ4LXpEekVFLV9yLU9hU29zVXpJY0QzN1lRVmtWRzZVa2pMOHZVQmV0ZTN4bnVkdVIxY3hCeTc2bXbSAcgBQVVfeXFMUE5xNTBCamMxVWRNWjBtUUJ5a1RZZmhxblhKSllfQkN6V2hVODg5aXJMVG5LZndQOXJNcVljUDYzNEZ6bk8xSGJNOGRsSW5RM3ptN25FVEcwR3pMdFotSTQ2NmNWNy1xdVRmRlNvMlNLbzB0TlNtRnhfUExRbWhoWGFsNFM1dEozbkhSV3l0eS04a0ZIU2hsSGljeVpqUmVLRzR1Y3hiT0Q4YWo4QkhXVlhER2wxVFNZZzJWZEJHVDRnQ2Z0RnhnTnQ?oc=5",
-      "fecha": "2026-12-22T09:02:55.000Z"
     }
   ]
 }
